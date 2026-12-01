@@ -8,6 +8,7 @@ You need to create a client in [Polar AccessLink](https://admin.polaraccesslink.
 * `https://my.home-assistant.io/redirect/oauth` (default)
 * or `https://your_access_to_ha/auth/external/callback` if [My Home Assistant](https://www.home-assistant.io/integrations/my/) is disabled
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace
@@ -19,6 +20,7 @@ Settings > Marketplace > search for "Polar" > Install.
 ### Manually
 
 Copy the `custom_components/polar` folder into the config folder.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
@@ -97,6 +99,7 @@ These statistics are separate from the sensors' own statistics, which only start
 
 ![Polar dashboard](./dashboard/screenshot.png)
 
+<!-- ha-marketplace:exclude-start -->
 ## Development
 
 ```bash
@@ -104,6 +107,7 @@ pip install -r requirements_test.txt ruff
 ruff check . && ruff format --check .
 pytest
 ```
+<!-- ha-marketplace:exclude-end -->
 
 ## Credits
 
