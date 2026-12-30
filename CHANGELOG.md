@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.4.1](https://github.com/Aohzan/hass-polar/compare/2.4.0...2.4.1) (2026-12-30)
+
+### Bug Fixes
+
+* install from the release archive ([#34](https://github.com/Aohzan/hass-polar/issues/34)) ([9d45062](https://github.com/Aohzan/hass-polar/commit/9d45062c82d4137d974961682feba6e3fb363399))
+
 ## [2.4.0](https://github.com/Aohzan/hass-polar/compare/2.3.0...2.4.0) (2026-11-22)
 
 ### Features
